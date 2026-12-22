@@ -1,0 +1,14 @@
+:root{--io-ink:#0B1824;--io-surface:#fff;--io-paper:#F4F8F7;--io-muted:#526574;--io-line:#DCE6E3;--io-success:#146C43;--io-warning:#8A5311;--io-error:#B42318;--io-info:#2557A7;--io-primary:#0D766D;--io-accent:#8DF4D2;--io-radius-sm:6px;--io-radius:10px;--io-radius-lg:16px;--io-radius-xl:24px;--io-font:Vazirmatn,Tahoma,sans-serif;--io-spacing:8px;}
+[data-io-brand="group"]{--io-primary:#0D766D;--io-accent:#8DF4D2;}
+[data-io-brand="site"]{--io-primary:#2855A2;--io-accent:#B8D6FF;}
+[data-io-brand="seo"]{--io-primary:#176B45;--io-accent:#A9E9BC;}
+[data-io-brand="app"]{--io-primary:#5945A3;--io-accent:#D6C9FF;}
+[data-io-brand="system"]{--io-primary:#0C6375;--io-accent:#A6E8F0;}
+[data-io-brand="network"]{--io-primary:#1C5790;--io-accent:#ACD8FF;}
+[data-io-brand="support"]{--io-primary:#166A60;--io-accent:#A8E5D0;}
+[data-io-brand="comp"]{--io-primary:#3D527B;--io-accent:#C6D3F0;}
+[data-io-brand="gate"]{--io-primary:#2B536C;--io-accent:#BDDCEC;}
+[data-io-brand="phone"]{--io-primary:#984916;--io-accent:#F7C9A4;}
+[data-io-brand="bazi"]{--io-primary:#953458;--io-accent:#FFC7E0;}
+[data-io-brand="play"]{--io-primary:#7044A3;--io-accent:#E8D2FF;}
+[data-io-brand="helloai"]{--io-primary:#6844A5;--io-accent:#E4D5FF;}

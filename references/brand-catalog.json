@@ -1,0 +1,119 @@
+[
+  {
+    "id": "group",
+    "name": "IO GROUP",
+    "primary": "#0D766D",
+    "accent": "#8DF4D2",
+    "category": "برند مادر",
+    "purpose": "یکپارچه‌سازی راهکارهای دیجیتال و هوش مصنوعی برای سازمان‌ها",
+    "domain": "iogroup.ir"
+  },
+  {
+    "id": "site",
+    "name": "IO SITE",
+    "primary": "#2855A2",
+    "accent": "#B8D6FF",
+    "category": "وب و تجربه دیجیتال",
+    "purpose": "طراحی وب، تجربه کاربری و توسعه سایت‌های تجاری",
+    "domain": "iosite.ir"
+  },
+  {
+    "id": "seo",
+    "name": "IO SEO",
+    "primary": "#176B45",
+    "accent": "#A9E9BC",
+    "category": "رشد ارگانیک",
+    "purpose": "تحلیل سئو، رتبه‌گیری، سلامت فنی و رشد ارگانیک",
+    "domain": "ioseo.ir"
+  },
+  {
+    "id": "app",
+    "name": "IO APP",
+    "primary": "#5945A3",
+    "accent": "#D6C9FF",
+    "category": "نرم‌افزار و ابزار",
+    "purpose": "توسعه نرم‌افزار، اپلیکیشن و ابزارهای کاربردی",
+    "domain": "ioapp.ir"
+  },
+  {
+    "id": "system",
+    "name": "IO SYSTEM",
+    "primary": "#0C6375",
+    "accent": "#A6E8F0",
+    "category": "اتوماسیون سازمانی",
+    "purpose": "اتوماسیون، گردش کار، فرم و مدیریت سازمان",
+    "domain": "iosystem.ir"
+  },
+  {
+    "id": "network",
+    "name": "IO NETWORK",
+    "primary": "#1C5790",
+    "accent": "#ACD8FF",
+    "category": "شبکه و زیرساخت",
+    "purpose": "مانیتورینگ زیرساخت، مدیریت شبکه و سرویس‌ها",
+    "domain": "ionetwork.ir"
+  },
+  {
+    "id": "support",
+    "name": "IO SUPPORT",
+    "primary": "#166A60",
+    "accent": "#A8E5D0",
+    "category": "میز خدمت و پشتیبانی",
+    "purpose": "HelpDesk، مدیریت تیکت، SLA و دانش‌نامه",
+    "domain": "iosupport.ir"
+  },
+  {
+    "id": "comp",
+    "name": "IO COMP",
+    "primary": "#3D527B",
+    "accent": "#C6D3F0",
+    "category": "تجهیزات رایانه و فناوری",
+    "purpose": "معرفی و خدمات رایانه و سخت‌افزار؛ مدل دقیق کسب‌وکار پیشنهادی",
+    "domain": "iocomp.ir"
+  },
+  {
+    "id": "gate",
+    "name": "IO GATE",
+    "primary": "#2B536C",
+    "accent": "#BDDCEC",
+    "category": "درگاه و پرتال",
+    "purpose": "پرتال، ورود متمرکز، دسترسی و فضای کاری",
+    "domain": "iogate.ir"
+  },
+  {
+    "id": "phone",
+    "name": "IO PHONE",
+    "primary": "#984916",
+    "accent": "#F7C9A4",
+    "category": "ارتباطات و تلفن",
+    "purpose": "ارتباطات سازمانی، VoIP و تلفن؛ مدل دقیق کسب‌وکار پیشنهادی",
+    "domain": "iophone.ir"
+  },
+  {
+    "id": "bazi",
+    "name": "IO BAZI",
+    "primary": "#953458",
+    "accent": "#FFC7E0",
+    "category": "بازی‌سازی و انتشار",
+    "purpose": "انتشار بازی‌های اصلی، فارسی و شبیه‌سازهای مدیریتی",
+    "domain": "iobazi.ir"
+  },
+  {
+    "id": "play",
+    "name": "IO PLAY",
+    "primary": "#7044A3",
+    "accent": "#E8D2FF",
+    "category": "تجربه و سرگرمی",
+    "purpose": "پرتال تجربه بازی و سرگرمی؛ مکمل IOBazi، نه نام تکراری",
+    "domain": "ioplay.ir"
+  },
+  {
+    "id": "helloai",
+    "name": "HELLO AI",
+    "primary": "#6844A5",
+    "accent": "#E4D5FF",
+    "category": "هوش مصنوعی · برند وابسته پیشنهادی",
+    "purpose": "دستیار هوش مصنوعی، MCP و ابزارهای خصوصی سازمانی",
+    "domain": "helloai.ir"
+  }
+]

@@ -26,4 +26,4 @@ Install the complete `iogroup-brand` folder into a skills directory supported by
 
 See [SKILL.md](SKILL.md) for the complete operating instructions.
 
-> **Asset status:** Brand assets and tokens are being populated from the original brand package; do not substitute newly generated logos for approved files.
+> **Asset status:** Canonical CSS/JSON tokens and the 13 original primary SVG **marks** are published under `references/logos/<domain>/`. Full wordmarks, dark/mono variants, social assets, and the PDF Brand Bible remain in the full ZIP distribution and are not yet mirrored to this GitHub repository. Do not substitute generated marks for those originals.

@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "brand": "IO Group",
+  "typography": {
+    "fa": "Vazirmatn",
+    "latin": "Space Grotesk",
+    "ui-latin": "Inter"
+  },
+  "base": {
+    "ink": "#0B1824",
+    "surface": "#FFFFFF",
+    "paper": "#F4F8F7",
+    "muted": "#526574",
+    "line": "#DCE6E3",
+    "mint": "#8DF4D2",
+    "success": "#146C43",
+    "warning": "#8A5311",
+    "error": "#B42318",
+    "info": "#2557A7"
+  },
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 16,
+    "xl": 24
+  },
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96
+  ],
+  "brands": {
+    "iogroup.ir": {
+      "name": "IO GROUP",
+      "primary": "#0D766D",
+      "accent": "#8DF4D2",
+      "category": "برند مادر",
+      "purpose": "یکپارچه‌سازی راهکارهای دیجیتال و هوش مصنوعی برای سازمان‌ها"
+    },
+    "iosite.ir": {
+      "name": "IO SITE",
+      "primary": "#2855A2",
+      "accent": "#B8D6FF",
+      "category": "وب و تجربه دیجیتال",
+      "purpose": "طراحی وب، تجربه کاربری و توسعه سایت‌های تجاری"
+    },
+    "ioseo.ir": {
+      "name": "IO SEO",
+      "primary": "#176B45",
+      "accent": "#A9E9BC",
+      "category": "رشد ارگانیک",
+      "purpose": "تحلیل سئو، رتبه‌گیری، سلامت فنی و رشد ارگانیک"
+    },
+    "ioapp.ir": {
+      "name": "IO APP",
+      "primary": "#5945A3",
+      "accent": "#D6C9FF",
+      "category": "نرم‌افزار و ابزار",
+      "purpose": "توسعه نرم‌افزار، اپلیکیشن و ابزارهای کاربردی"
+    },
+    "iosystem.ir": {
+      "name": "IO SYSTEM",
+      "primary": "#0C6375",
+      "accent": "#A6E8F0",
+      "category": "اتوماسیون سازمانی",
+      "purpose": "اتوماسیون، گردش کار، فرم و مدیریت سازمان"
+    },
+    "ionetwork.ir": {
+      "name": "IO NETWORK",
+      "primary": "#1C5790",
+      "accent": "#ACD8FF",
+      "category": "شبکه و زیرساخت",
+      "purpose": "مانیتورینگ زیرساخت، مدیریت شبکه و سرویس‌ها"
+    },
+    "iosupport.ir": {
+      "name": "IO SUPPORT",
+      "primary": "#166A60",
+      "accent": "#A8E5D0",
+      "category": "میز خدمت و پشتیبانی",
+      "purpose": "HelpDesk، مدیریت تیکت، SLA و دانش‌نامه"
+    },
+    "iocomp.ir": {
+      "name": "IO COMP",
+      "primary": "#3D527B",
+      "accent": "#C6D3F0",
+      "category": "تجهیزات رایانه و فناوری",
+      "purpose": "معرفی و خدمات رایانه و سخت‌افزار؛ مدل دقیق کسب‌وکار پیشنهادی"
+    },
+    "iogate.ir": {
+      "name": "IO GATE",
+      "primary": "#2B536C",
+      "accent": "#BDDCEC",
+      "category": "درگاه و پرتال",
+      "purpose": "پرتال، ورود متمرکز، دسترسی و فضای کاری"
+    },
+    "iophone.ir": {
+      "name": "IO PHONE",
+      "primary": "#984916",
+      "accent": "#F7C9A4",
+      "category": "ارتباطات و تلفن",
+      "purpose": "ارتباطات سازمانی، VoIP و تلفن؛ مدل دقیق کسب‌وکار پیشنهادی"
+    },
+    "iobazi.ir": {
+      "name": "IO BAZI",
+      "primary": "#953458",
+      "accent": "#FFC7E0",
+      "category": "بازی‌سازی و انتشار",
+      "purpose": "انتشار بازی‌های اصلی، فارسی و شبیه‌سازهای مدیریتی"
+    },
+    "ioplay.ir": {
+      "name": "IO PLAY",
+      "primary": "#7044A3",
+      "accent": "#E8D2FF",
+      "category": "تجربه و سرگرمی",
+      "purpose": "پرتال تجربه بازی و سرگرمی؛ مکمل IOBazi، نه نام تکراری"
+    },
+    "helloai.ir": {
+      "name": "HELLO AI",
+      "primary": "#6844A5",
+      "accent": "#E4D5FF",
+      "category": "هوش مصنوعی · برند وابسته پیشنهادی",
+      "purpose": "دستیار هوش مصنوعی، MCP و ابزارهای خصوصی سازمانی"
+    }
+  }
+}

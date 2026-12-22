@@ -1,0 +1,18 @@
+---
+name: iogroup-brand
+description: Design, build, redesign and audit IO Group family websites, landing pages, dashboards, WordPress/Elementor themes and visual assets using the original IO Group Brand Bible, domain-specific logos and design tokens. Trigger on IO Group or any domain in the brand catalog, or explicit iogroup-brand requests.
+---
+# IO Group Brand System v1.0.0
+
+## Workflow
+1. Identify the exact target domain using `references/brand-catalog.json`. Normalize www and case; never guess an unknown brand. For ambiguous domains ask which brand. HelloAI is a proposed affiliate, not an approved ownership claim.
+2. Read the matching catalog entry (purpose, audience, tone, hero, CTA) and `references/design-tokens.json`. Use `references/io-design-tokens.css` as the canonical CSS foundation. Read relevant pages of `references/IO-Group-Brand-Bible-FA.pdf` when detailed visual rules are needed. The original assets take precedence over new stylistic ideas.
+3. Select the exact original SVG from `references/logos/<domain>/`: primary for light surfaces, reverse for dark surfaces, mono for single-color contexts; mark for compact use and favicon.svg for browser tabs. Never redraw, distort, recolor, crop or substitute the logo. Preserve aspect ratio and clear space per Bible. Do not invent logos for unknown domains.
+4. Inspect existing content and architecture before editing. Preserve URLs, working functionality, SEO metadata, structured data and content unless explicitly asked to change them. Use a backup/staging environment and restrict changes to requested scope. Default to local PHP/CSS/JS for XAMPP requests; use native Elementor widgets when requested. Do not publish to production without authorization.
+5. Build mobile-first, Persian RTL with lang=fa and dir=rtl, CSS logical properties, Vazirmatn for Persian, Space Grotesk for Latin branding and Inter for Latin UI. Obtain licensed font files from their official distributions or existing project; do not bundle font binaries here. Use shared neutral surfaces, spacing and radius tokens; use domain primary and accent for hierarchy, not arbitrary gradients. Preserve LTR for code and technical identifiers.
+6. Build semantic header/navigation, clear hero with one primary CTA, relevant proof/services, useful content, and footer with truthful group affiliation. For dashboards prioritize task flow, readable tables, accessible states and responsive navigation. Use actual business evidence; no invented clients, reviews, metrics, certifications or ranking guarantees. Gaming brands may be more expressive while retaining shared geometry and tokens.
+7. Check keyboard access, visible focus, labels, alt text, reduced motion, contrast WCAG AA (4.5:1 normal text, 3:1 large text and relevant UI boundaries), 44px preferred touch targets, no horizontal overflow at 320px, responsive layout at 375/768/1024/1440px, loading/error/empty states, image sizing, lazy loading below fold, and performance. Aim for LCP <=2.5s, INP <=200ms, CLS <=0.1; report measurements only when actually tested. Use real browser checks when available.
+8. Report domain, token/asset choices, files changed, tests actually run, remaining risks and rollback path. Distinguish proposals from deployed work. Do not claim successful installation or publication without verification.
+
+## Reference hierarchy
+Original Brand Bible and matching original SVGs > original token files and catalog > implementation defaults in this skill. Explicit user changes override defaults; record intentional brand deviations. Keep unrelated websites untouched. Do not overwrite brand assets without approval.
